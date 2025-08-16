@@ -1,9 +1,9 @@
 # Portfolio UI Design (Figma)
 
-This repository showcases my UI/UX design created in **Figma**.
+This repository showcases my UI/UX design created in .
 
 ## 🔗 Live Design
-👉 [View Figma Project]([PASTE-YOUR-FIGMA-LINK-HERE](https://www.figma.com/design/9i3rdmOBHLDM5JwO1VWIPw/donut?node-id=0-1&p=f&t=mebNuAAqfh5oYJCZ-0))
+👉 [[View Figma Project](https://www.figma.com/design/9i3rdmOBHLDM5JwO1VWIPw/donut?node-id=0-1&p=f&t=hxVsAbtejEfWGxVD-0)]
 
 ## 📸 Screenshots
 
